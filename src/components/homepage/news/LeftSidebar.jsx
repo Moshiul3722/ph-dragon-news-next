@@ -9,7 +9,7 @@ const LeftSidebar = ({ categories, active_id }) => {
           return (
             <li
               key={cat.category_id}
-              className={`${active_id === cat.category_id && "bg-slate-100"}bg-slate-100 rounded-md font-bold text-center text-lg`}
+              className={`${active_id === cat.category_id && "bg-slate-100"} rounded-md font-bold text-center text-lg`}
             >
               <Link href={`/category/${cat.category_id}`} className="p-2 block">
                 {cat.category_name}
